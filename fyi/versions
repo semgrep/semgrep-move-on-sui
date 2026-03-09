@@ -20,7 +20,7 @@ Last change in file:
 ---
 File: semgrep-grammars/src/semgrep-move-on-sui/grammar.js
 Git repo name: ocaml-tree-sitter-semgrep
-Latest commit in repo: 208d2435230cdf92324e794be0101bbbae48d48f
+Latest commit in repo: c869123493a655eeb61c380361f27b036fd71dc1
 Last change in file:
   commit 208d2435230cdf92324e794be0101bbbae48d48f
   Author: maxmysten <max.spector@mystenlabs.com>
